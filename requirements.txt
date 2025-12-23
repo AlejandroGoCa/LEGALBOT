@@ -1,0 +1,15 @@
+# LegalBot - Dependencias del Proyecto
+# Python 3.10+
+
+# Framework de interfaz web
+streamlit==1.31.0
+
+# LangChain y componentes relacionados
+langchain==0.1.6
+langchain-openai==0.0.5
+
+# Cliente de OpenAI
+openai==1.10.0
+
+# Utilidades adicionales
+python-dotenv==1.0.1
